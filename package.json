@@ -1,0 +1,4 @@
+{"name":"student-result-management-system","private":true,"type":"module",
+"scripts":{"api":"node server/index.js","seed":"node server/index.js --seed","web":"vite","build":"vite build"},
+"dependencies":{"bcryptjs":"^2.4.3","dotenv":"^16.4.0","express":"^5.1.0","jsonwebtoken":"^9.0.2","mongoose":"^8.9.0","react":"^19.0.0","react-dom":"^19.0.0","recharts":"^2.15.0"},
+"devDependencies":{"@tailwindcss/vite":"^4.0.0","@vitejs/plugin-react":"^4.3.0","tailwindcss":"^4.0.0","vite":"^6.0.0"}}
